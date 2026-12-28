@@ -1,6 +1,6 @@
-# Missables
+# Missables v1.0
 
-A PengVIn story-mode mod for GTA VI 1.0.2.1, ABI 1.10. The launcher entry starts disabled. Use a spare story slot. The game can save the resulting progress.
+A PengVIn story-mode mod for GTA VI 1.0.2.1, ABI 1.10. The launcher and mod log show version 1.0.0. The launcher entry starts disabled. Use a spare story slot. The game can save the resulting progress.
 
 ## 1010 and the Cheetah
 
@@ -27,6 +27,8 @@ Select one action, then resume play. Each checks its item group before recording
 **Jason hair**, **Lucia hair** and **Lucia makeup** optionally allow selected magazine styles through script visibility and availability checks. The switches start off. Reopen the shop to compare. The shop handles prices and purchases. In-store availability and liveries remain unverified.
 
 ## Verification
+
+Version 1.0 keeps the gameplay code tested in 0.2.0. The following results come from those in-game tests on disposable saves.
 
 On a disposable Chapter 3 copy, the garage objective stayed active until the player walked up and used the keypad. The game then marked the garage objective complete. In a separate run, pressing the button twice with the garage active left it active. A story with the closing post kept its original progress.
 

@@ -1,2 +1,2 @@
 #pragma once
-#define MOD_LABEL "Missables 0.2.0"
+#define MOD_LABEL "Missables 1.0.0"
