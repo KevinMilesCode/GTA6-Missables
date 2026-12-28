@@ -2,7 +2,14 @@
 
 [Installation](../README.md#install) · [Cheetah](#cheetah) · [Blista](#blista) · [Thrax](#thrax) · [Growler](#growler) · [Radio](#radio) · [Magazine styles](#magazine-styles)
 
-Make a separate manual save, then open **Pause → PengVIn → Mods → Missables**. Choose one action at a time and resume play. If you’re in a mission, wait for free roam.
+## Using the mod menu
+
+**Enabling Missables in the launcher leaves your progress alone.** Make a separate manual save, wait for free roam and open **Pause → PengVIn → Mods → Missables**. Choose each shortcut individually.
+
+- **Hunt buttons** run once when you resume play. For example, **The Vault Radio** counts only its three posters. To get **The Sniper of La Perle** as well, reopen the menu and select it separately.
+- **1010 next load** starts off. Turn it on only when you’re ready to load the save you want to use. It switches itself off after that load.
+- **Magazine styles** start off. Each switch stays on until you turn it off.
+- **Check Vanessa’s keypad** only reports whether the garage is ready.
 
 ## Cheetah
 
