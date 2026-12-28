@@ -52,7 +52,7 @@ constexpr Hunt list[] = {
     {"ahol", "Finish AHOL scans", "Count missing artwork toward all 112. Check your phone for Diablo Roofing. The game may pay its reward.", 0x9179d7b0, art.data(), art.size()},
     {"vault", "The Vault Radio", "Count the three venue posters and let the game unlock the station.", 0xa79c78fa, vault.data(), vault.size()},
     {"sniper", "The Sniper of La Perle", "Count the four posters for this playlist.", 0x595a1e75, sniper.data(), sniper.size()},
-    {"murals", "1010 mural photos", "Experimental. Use during the 1010 collab. Check for the text before going to Southside Storage. Keypad code 1010.", 0xc8922beb, murals.data(), murals.size()},
+    {"murals", "1010 · Southside Storage", "Skip the five photos once the collab is active. Walk to the keypad and enter 1010 yourself.", 0xc8922beb, murals.data(), murals.size()},
     {"no_flusher", "No Flusher · Thrax clues", "Finish the 15 tag scans. Investigate the garage clues and steal the Thrax yourself.", 0xeda00091, tags.data(), tags.size()}
 };
 constexpr uint64_t category = 0xE5A161098DA2AD0D;
