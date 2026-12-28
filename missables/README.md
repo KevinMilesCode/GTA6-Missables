@@ -1,47 +1,77 @@
-# Missables v1.0
+# Missables player guide
 
-A PengVIn story-mode mod for GTA VI 1.0.2.1, ABI 1.10. The launcher and mod log show version 1.0.0. The launcher entry starts disabled. Use a spare story slot. The game can save the resulting progress.
+[Installation](../README.md#install) · [Cheetah](#cheetah) · [Blista](#blista) · [Thrax](#thrax) · [Growler](#growler) · [Radio](#radio) · [Magazine styles](#magazine-styles)
 
-## 1010 and the Cheetah
+Make a separate manual save, then open **Pause → PengVIn → Mods → Missables**. Choose one action at a time and resume play. If you’re in a mission, wait for free roam.
 
-1. In PengVIn’s mod settings or **Pause → PengVIn → Mods → Missables**, switch on **1010 next load**. Load the intended Chapter 3 story. The setting applies to the next story loaded and switches itself off. Save any unrelated progress you want to keep before reloading.
-2. Wait for free roam. The mod checks the existing collab announcement during loading. If unopened, it marks that one post delivered and read by Lucia. The game creates the five clues and the hunt. The mod records missing photos only once it can see the hunt objectives.
-3. When the mod reports **Southside Storage objective active**, go to the shutter behind Slator Towing. Walk up to the small keypad beside the door and enter **1010**. Opening the garage and claiming the Cheetah are yours to do.
+## Cheetah
 
-If the collab has already started, use **1010 · Southside Storage** in free roam without reloading. It also checks whether the garage step is already active. Repeating it leaves existing photos, posts and completed objectives alone. It never writes a keypad code, ownership, money or quest outcome.
+The 1010 collab starts in Chapter 3. Pick the option that matches your save.
 
-An early story, an unrecognized post table or a closed competition stops the shortcut. No announcement is inserted or removed. The mod leaves the game's actual feed visible. A missing or partially registered event can require a reload. The post and objective layouts are specific to this game build and PengVIn memory layout. A different layout can disable the shortcut.
-
-## Other actions
-
-Select one action, then resume play. Each checks its item group before recording missing finds. Loading another story or disabling the mod interrupts pending scans.
-
-| Action | Next step |
+| Where you are | What to select |
 | --- | --- |
-| Finish AHOL scans | Wait for the Diablo Roofing message after 112 scans. Walk up to the middle of the shutter and use **Open**. The game also initiates a $25,000 payment. |
-| No Flusher · Thrax clues | From Chapter 3, skip the 15 tags. Follow the group chat, wait for the HQ invitation and check the note by its keypad. Investigation, theft and registration remain playable. |
-| Check Vanessa’s keypad | Read-only. If the laptop and garage objectives match, go to Del Rio Boulevard and enter 92665. This check cannot restore a missed laptop visit. |
-| The Vault Radio | Count three venue posters, then check the station list. |
-| The Sniper of La Perle | Count four posters, then check Unique Playlists. |
+| You haven’t opened the collab post | Turn on **1010 next load** in the launcher or pause menu, then load the Chapter 3 save you want to use. The switch turns itself off after that load. |
+| The collab is underway | Choose **1010 · Southside Storage** in free roam. You can keep playing without a reload. |
+| You’ve taken all five photos | Choose **1010 · Southside Storage** to check whether the garage objective is active. |
 
-**Jason hair**, **Lucia hair** and **Lucia makeup** optionally allow selected magazine styles through script visibility and availability checks. The switches start off. Reopen the shop to compare. The shop handles prices and purchases. In-store availability and liveries remain unverified.
+When you use **1010 next load**, Missables marks the opening post as read by Lucia. It stays in the feed. The game creates the clues, then Missables fills in the missing photos. The shortcut won’t reopen a closed competition.
 
-## Verification
+Wait for **Southside Storage objective active**. Drive behind Slator Towing, get out and walk right up to the small keypad beside the shutter. Standing in front of the garage door can leave you out of reach.
 
-Version 1.0 keeps the gameplay code tested in 0.2.0. The following results come from those in-game tests on disposable saves.
+<details>
+<summary>Show the Southside Storage code</summary>
 
-On a disposable Chapter 3 copy, the garage objective stayed active until the player walked up and used the keypad. The game then marked the garage objective complete. In a separate run, pressing the button twice with the garage active left it active. A story with the closing post kept its original progress.
+Enter **1010** at the keypad.
 
-The final build ran on a fresh Chapter 3 copy without test movement or clock controls. Starting from an unread post and no photos, the game displayed **1010 Murals Complete** and activated the Southside Storage objective. The one-time switch turned itself off. Later chapters and reopening the post from the phone after completion remain untested.
+</details>
 
-Other Chapter 3 checks used separate story copies.
+If the garage prompt is missing, check the collab on your phone and use **1010 · Southside Storage** again in free roam. The mural completion notification can appear before the garage is ready.
 
-- **No Flusher** reached 15/15. The game displayed **No Flusher Tags Complete**, Cal discussed Node in WhatUp and the group welcomed both characters. The separate HQ invitation, keypad and mansion remain unverified even after advancing the lab clock.
-- **Vanessa** had an **Enter Code** prompt below the purple bow on a save with her laptop already solved. The keypad check distinguished that state from a used keypad on another save.
-- **AHOL** reached 112/112, showed a pending $25,000 payment and presented **Open** at the closed Diablo Roofing shutter. Notifications were still displaying earlier counts. The test stopped before opening the shutter.
+## Blista
 
-For a comparison, use an isolated story copy and record the initial state, run a single action, then repeat it. Check the actual phone message, objective or door prompt before claiming a vehicle. A scan count alone is insufficient.
+Choose **Finish AHOL scans** to fill in the remaining artwork. There are 112 pieces, so you may still see notifications for earlier scans after the collection is complete. The game can also issue a $25,000 payment.
 
-## Build
+Watch for the Diablo Roofing message. At the garage, get out and walk up to the **middle of the shutter** for the **Open** prompt.
 
-Run `bash src/build.sh test` from the mod directory with Bash and G++ supporting C++17. The script builds `libmissables.so` and runs a simulated host. Lab movement and clock controls are excluded from the mod.
+## Thrax
+
+From Chapter 3, choose **No Flusher · Thrax clues** to fill in the 15 tags. Open WhatUp and follow the messages from Cal and the No Flusher group.
+
+The message about locating Node and the invitation to HQ are separate. The shortcut covers the tags and starts the conversation. The HQ invitation and keypad remain unconfirmed in v1.0. If the invitation arrives, follow its directions and inspect the note by the keypad. You’ll still need to investigate, steal the Thrax and register it.
+
+## Growler
+
+Choose **Check Vanessa’s keypad** to find out whether the Del Rio Boulevard garage is ready. This only checks progress. You still need to solve Vanessa’s laptop puzzle in Chapter 3, and the check can’t restore a missed visit.
+
+If the keypad is active, walk up to the purple bow at the garage and look for **Enter Code**.
+
+<details>
+<summary>Show the Del Rio Boulevard code</summary>
+
+Enter **92665** at the keypad.
+
+</details>
+
+## Radio
+
+- **The Vault Radio** fills in three venue posters. Check your station list.
+- **The Sniper of La Perle** fills in four posters. Check **Unique Playlists**.
+
+## Magazine styles
+
+Turn on **Jason · magazine hair**, **Lucia · magazine hair** or **Lucia · magazine makeup**, then reopen the shop. These experimental options may make additional styles available. You still pay the usual price. All three switches start off.
+
+## If a scan stops
+
+Loading another story or turning off Missables interrupts a scan. Return to free roam and choose the same hunt again to continue from your existing progress. To undo progress that the game has saved, load your earlier manual save.
+
+---
+
+[Back to Missables](../README.md) · [Credits](CREDITS.md)
+
+<details>
+<summary>Build from source</summary>
+
+You’ll need Bash and a C++17 compiler (G++). Run `bash missables/src/build.sh test` from the repository root. The script builds `missables/libmissables.so` and runs the host simulation. Install the library alongside `missables/mod.toml`.
+
+</details>
