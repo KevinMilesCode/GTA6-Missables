@@ -1,4 +1,11 @@
 #!/usr/bin/env bash
-set -eu
+set -euo pipefail
 cd "$(dirname "$0")"
-"${CXX:-g++}" -std=c++17 -Wall -Wextra -Wpedantic -Werror -O2 -fvisibility=hidden -fno-exceptions -fno-rtti -fPIC -shared -Wl,-z,defs,-z,relro,-z,now missables.cpp -o ../libmissables.so
+flags=(-std=c++17 -Wall -Wextra -Wpedantic -Werror -O2 -fvisibility=hidden -fno-exceptions -fno-rtti)
+g++ "${flags[@]}" -fPIC -shared -Wl,-z,defs,-z,relro,-z,now main.cpp -o ../libmissables.so
+if [[ "${1:-}" == test ]]; then
+  temp=$(mktemp -d)
+  trap 'rm -f "$temp/test" && rmdir "$temp"' EXIT
+  g++ "${flags[@]}" test.cpp -ldl -o "$temp/test"
+  "$temp/test"
+fi

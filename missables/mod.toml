@@ -1,6 +1,6 @@
 name = "Missables"
 version = "0.1.0"
-description = "Experimental story mode unlock actions. Only The Vault is wired in this draft."
+description = "Finish selected story scans and leave garage visits, thefts and purchases to the player."
 library = "libmissables.so"
 enabled = false
 abi = "1.10"
