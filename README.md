@@ -1,10 +1,10 @@
 # Missables
 
-Choose which hunts to skip in GTA VI story mode. Fill in missing mural photos, artwork scans, tags or radio posters. You still follow the messages, open the garages and collect the cars yourself. Missables also checks Vanessa’s keypad and offers three optional magazine style switches.
+Choose which hunts to skip in story mode. Fill in missing mural photos, artwork scans, tags or radio posters. You still follow the messages, open the garages and collect the cars yourself. Missables also checks Vanessa’s keypad and offers three optional magazine style switches.
 
 **[Download v1.0.1](https://github.com/KevinMilesCode/GTA6-Missables/releases/tag/v1.0.1)** · [Install](#install) · [Player guide and garage codes](missables/README.md) · [Credits](missables/CREDITS.md)
 
-GTA VI 1.0.2.1 · PengVIn ABI 1.10 · Linux x86-64
+Build 1.0.2.1 · PengVIn ABI 1.10 · Linux x86-64
 
 ## How it works
 
@@ -29,6 +29,8 @@ GTA VI 1.0.2.1 · PengVIn ABI 1.10 · Linux x86-64
 **Defaults** — The 1010 load switch and all three style switches start off. Turning off **Enabled** in the mod menu cancels pending scans. **Performance log** writes local timing summaries and can be switched off.
 
 ## Install
+
+**Version 1.0.1 is available on GitHub.** The community catalog request is closed while further playtests are pending. Add the GitHub source in PengVIn or download the archive directly.
 
 ### In PengVIn
 
