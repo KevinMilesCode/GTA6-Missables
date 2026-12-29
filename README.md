@@ -1,32 +1,32 @@
 # Missables
 
-Missables lets you skip individual photo and poster hunts in GTA VI story mode. Skip the five murals for the Cheetah, then drive to Southside Storage, enter the code and take the car home yourself.
+Choose which hunts to skip in GTA VI story mode. Fill in missing mural photos, artwork scans, tags or radio posters. You still follow the messages, open the garages and collect the cars yourself. Missables also checks Vanessa’s keypad and offers three optional magazine style switches.
 
-**[Download v1.0.1](https://github.com/KevinMilesCode/GTA6-Missables/releases/tag/v1.0.1)** · [Player guide](missables/README.md) · [Credits](missables/CREDITS.md)
+**[Download v1.0.1](https://github.com/KevinMilesCode/GTA6-Missables/releases/tag/v1.0.1)** · [Install](#install) · [Player guide and garage codes](missables/README.md) · [Credits](missables/CREDITS.md)
 
 GTA VI 1.0.2.1 · PengVIn ABI 1.10 · Linux x86-64
 
 ## How it works
 
-**Nothing unlocks automatically.** Enabling Missables in the launcher makes its menu available. You choose each shortcut individually.
+**Nothing unlocks automatically.** Enable Missables in the launcher, then open **Pause → PengVIn → Mods → Missables** in free roam. Pick one hunt and resume play. Each button runs once and fills in only the missing items in that set. Open the menu again to choose another.
 
-1. Open **Pause → PengVIn → Mods → Missables** in free roam.
-2. Select the hunt you want to skip, then resume play. Each button runs once and fills in only the missing collectibles for that hunt.
-3. Open the menu again if you want to skip another hunt.
-
-For example, choosing **Finish AHOL scans** leaves your 1010 photos, No Flusher tags and radio posters alone. **1010 next load** and the magazine style switches are off by default.
+**Make a separate manual save first.** The game can save completed scans, story progress and payments. Disabling or removing Missables won’t undo them.
 
 ## Choose your shortcuts
 
-| Menu option | What you skip | What you do next |
+| Choose in the mod menu | What Missables does | What you do next |
 | --- | --- | --- |
-| [1010 · Southside Storage](missables/README.md#cheetah) | 5 mural photos during the collab | Use the keypad at Southside Storage for the Cheetah. |
-| [Finish AHOL scans](missables/README.md#blista) | 112 artwork scans | Watch for the Diablo Roofing text and open the shutter on foot for the Blista. |
-| [No Flusher · Thrax clues](missables/README.md#thrax) | 15 tags | Follow the group chat in WhatUp. You’ll still need an invitation to HQ. |
-| [The Vault Radio](missables/README.md#radio) | 3 venue posters | Look for the station on your radio. |
-| [The Sniper of La Perle](missables/README.md#radio) | 4 posters | Open **Unique Playlists**. |
+| [1010 · Southside Storage](missables/README.md#cheetah) | Fills in the five mural photos during the Chapter 3 collab. | Wait for the garage objective, drive behind Slator Towing and enter the code at the keypad for the Cheetah. |
+| [Finish AHOL scans](missables/README.md#blista) | Counts the remaining artwork toward 112 scans. The game may pay $25,000. | Watch for the Diablo Roofing message. Walk to the middle of the shutter and choose **Open** for the Blista. |
+| [No Flusher · Thrax clues](missables/README.md#thrax) | Fills in the 15 tags and starts the group chat. | Follow Cal’s messages in WhatUp. You still need an HQ invitation to continue. |
+| [The Vault Radio](missables/README.md#radio) | Counts three venue posters. | Check your station list. |
+| [The Sniper of La Perle](missables/README.md#radio) | Counts four posters, separately from The Vault. | Open **Unique Playlists**. |
+| [Check Vanessa’s keypad](missables/README.md#growler) | After you solve Vanessa’s laptop puzzle in Chapter 3, checks whether her Growler garage is ready. | If it’s active, approach the purple bow on Del Rio Boulevard. This check can’t restore a missed visit. |
+| [Magazine styles](missables/README.md#magazine-styles) | Offers separate experimental switches for Jason’s hair, Lucia’s hair and Lucia’s makeup. | Enable the styles you want, reopen the shop and pay the normal price. Each switch stays on until you turn it off. |
 
-You can also [check Vanessa’s garage](missables/README.md#growler) after solving her laptop puzzle or try [magazine hairstyles and makeup](missables/README.md#magazine-styles).
+**Starting 1010** — If you haven’t opened the collab post, enable **1010 next load** before loading your Chapter 3 save. It marks the existing post as read by Lucia, lets the game create the clues and switches itself off. If the collab is underway, use **1010 · Southside Storage** in free roam. A closed competition stays closed. [Find the keypad and reveal the code](missables/README.md#cheetah).
+
+**Defaults** — The 1010 load switch and all three style switches start off. Turning off **Enabled** in the mod menu cancels pending scans. **Performance log** writes local timing summaries and can be switched off.
 
 ## Install
 
@@ -43,15 +43,17 @@ You can also [check Vanessa’s garage](missables/README.md#growler) after solvi
 
 ### Manual install
 
-Download the [Linux x86-64 package](https://github.com/KevinMilesCode/GTA6-Missables/releases/download/v1.0.1/missables-1.0.1-linux-x86_64.tar.gz). Extract the `missables` folder into PengVIn’s mods directory. Check that `mod.toml` and `libmissables.so` are directly inside `~/.local/share/PengVIn/mods/missables/`, then enable **Missables** in the launcher.
+Download the [Linux x86-64 package](https://github.com/KevinMilesCode/GTA6-Missables/releases/download/v1.0.1/missables-1.0.1-linux-x86_64.tar.gz). Extract the `missables` folder into PengVIn’s mods directory. Check that `mod.toml` and `libmissables.so` are directly inside the `missables` folder (by default, `~/.local/share/PengVIn/mods/missables/`), then enable **Missables** in the launcher.
 
-**Make a separate manual save before using a shortcut.** Turning off the mod won’t undo progress the game has saved. Finishing AHOL can trigger a $25,000 payment.
+## What to expect
 
-## Going for the Cheetah?
+The Southside Storage keypad was confirmed in Chapter 3. AHOL reached the **Open** prompt and a pending payment. No Flusher started the group chat. The final Blista pickup, No Flusher HQ invitation and keypad, and magazine styles in shops still need in-game confirmation. Vanessa’s option only checks the garage. The style switches may overlap with Hair Control, Mirror Styles or Persistent Makeup.
 
-If you haven’t started the 1010 collab, turn on **1010 next load** and load your Chapter 3 save. If you’ve already started, select **1010 · Southside Storage** in free roam. Once the garage objective is active, head behind Slator Towing.
+## Update or remove
 
-[Find the keypad and reveal the code →](missables/README.md#cheetah)
+Close the game first. In **Mods → Installed**, select **Missables**. Choose **Update** when available, or disable the mod and choose **Remove**. For a manual install, close PengVIn too, move your old `missables` folder outside the mods directory and extract the new folder to update. Leave it out to uninstall.
+
+If a scan stops, return to free roam and choose the same hunt to resume. To roll back saved progress, load your earlier manual save. [Report a problem](https://github.com/KevinMilesCode/GTA6-Missables/issues) with the game build, PengVIn version, chapter and option you chose.
 
 ## Terms of use
 
