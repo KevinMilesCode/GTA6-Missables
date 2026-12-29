@@ -1,6 +1,7 @@
 name = "Missables"
-version = "1.0.0"
-description = "Finish selected story scans and leave garage visits, thefts and purchases to the player."
+version = "1.0.1"
+author = "KevinMilesCode"
+description = "Choose individual photo and poster hunts to skip in the mod menu. Enabling Missables alone leaves story progress unchanged."
 library = "libmissables.so"
 enabled = false
 abi = "1.10"

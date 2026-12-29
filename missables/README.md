@@ -1,6 +1,6 @@
 # Missables player guide
 
-[Installation](../README.md#install) · [Cheetah](#cheetah) · [Blista](#blista) · [Thrax](#thrax) · [Growler](#growler) · [Radio](#radio) · [Magazine styles](#magazine-styles)
+[Installation](https://github.com/KevinMilesCode/GTA6-Missables#install) · [Cheetah](#cheetah) · [Blista](#blista) · [Thrax](#thrax) · [Growler](#growler) · [Radio](#radio) · [Magazine styles](#magazine-styles)
 
 ## Using the mod menu
 
@@ -44,7 +44,7 @@ Watch for the Diablo Roofing message. At the garage, get out and walk up to the 
 
 From Chapter 3, choose **No Flusher · Thrax clues** to fill in the 15 tags. Open WhatUp and follow the messages from Cal and the No Flusher group.
 
-The message about locating Node and the invitation to HQ are separate. The shortcut covers the tags and starts the conversation. The HQ invitation and keypad remain unconfirmed in v1.0. If the invitation arrives, follow its directions and inspect the note by the keypad. You’ll still need to investigate, steal the Thrax and register it.
+The message about locating Node and the invitation to HQ are separate. The shortcut covers the tags and starts the conversation. The HQ invitation and keypad remain unconfirmed. If the invitation arrives, follow its directions and inspect the note by the keypad. You’ll still need to investigate, steal the Thrax and register it.
 
 ## Growler
 
@@ -74,7 +74,7 @@ Loading another story or turning off Missables interrupts a scan. Return to free
 
 ---
 
-[Back to Missables](../README.md) · [Credits](CREDITS.md)
+[Back to Missables](https://github.com/KevinMilesCode/GTA6-Missables) · [Credits](CREDITS.md) · [Terms of use](LICENSE)
 
 <details>
 <summary>Build from source</summary>

@@ -2,7 +2,7 @@
 
 Missables lets you skip individual photo and poster hunts in GTA VI story mode. Skip the five murals for the Cheetah, then drive to Southside Storage, enter the code and take the car home yourself.
 
-**[Download v1.0](https://github.com/KevinMilesCode/GTA6-Missables/releases/tag/v1.0)** · [Player guide](missables/README.md) · [Credits](missables/CREDITS.md)
+**[Download v1.0.1](https://github.com/KevinMilesCode/GTA6-Missables/releases/tag/v1.0.1)** · [Player guide](missables/README.md) · [Credits](missables/CREDITS.md)
 
 GTA VI 1.0.2.1 · PengVIn ABI 1.10 · Linux x86-64
 
@@ -30,14 +30,29 @@ You can also [check Vanessa’s garage](missables/README.md#growler) after solvi
 
 ## Install
 
-1. Download [`mod.toml`](https://github.com/KevinMilesCode/GTA6-Missables/releases/download/v1.0/mod.toml) and [`libmissables.so`](https://github.com/KevinMilesCode/GTA6-Missables/releases/download/v1.0/libmissables.so).
-2. Put both files in a folder named `missables` inside PengVIn’s mods directory. The default location is `~/.local/share/PengVIn/mods/missables/`.
-3. Enable **Missables** in the PengVIn launcher and start the game.
+### In PengVIn
 
-**Make a separate manual save first.** The game can save your progress. Turning off the mod won’t undo it.
+1. Open **Mods → Browse → Sources** and paste the repository link into **Source link**.
+
+   ```text
+   https://github.com/KevinMilesCode/GTA6-Missables
+   ```
+
+2. Select **Add**, find **Missables** in **Browse** and choose **Install**.
+3. Open **Installed** and enable **Missables**. Start the game and choose a shortcut in the pause menu.
+
+### Manual install
+
+Download the [Linux x86-64 package](https://github.com/KevinMilesCode/GTA6-Missables/releases/download/v1.0.1/missables-1.0.1-linux-x86_64.tar.gz). Extract the `missables` folder into PengVIn’s mods directory. Check that `mod.toml` and `libmissables.so` are directly inside `~/.local/share/PengVIn/mods/missables/`, then enable **Missables** in the launcher.
+
+**Make a separate manual save before using a shortcut.** Turning off the mod won’t undo progress the game has saved. Finishing AHOL can trigger a $25,000 payment.
 
 ## Going for the Cheetah?
 
 If you haven’t started the 1010 collab, turn on **1010 next load** and load your Chapter 3 save. If you’ve already started, select **1010 · Southside Storage** in free roam. Once the garage objective is active, head behind Slator Towing.
 
 [Find the keypad and reveal the code →](missables/README.md#cheetah)
+
+## Terms of use
+
+© 2026 KevinMilesCode. You can download, build and play Missables for personal use. Please share the official link. Get permission before redistributing the mod or its source, publishing modified versions or selling copies. [Full terms](LICENSE) · [Third-party credits](missables/CREDITS.md)

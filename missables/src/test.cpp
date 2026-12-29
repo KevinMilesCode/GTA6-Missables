@@ -91,12 +91,13 @@ int main() {
     h.log=[](uintptr_t,pengvin_log_level_t,pengvin_utf8_t text){
         last.assign(reinterpret_cast<const char*>(text.data),text.len);
     };
-    h.config.register_bool=[](uintptr_t,pengvin_utf8_t key,pengvin_utf8_t,pengvin_utf8_t,bool,
+    h.config.register_bool=[](uintptr_t,pengvin_utf8_t key,pengvin_utf8_t,pengvin_utf8_t,bool defaultValue,
         pengvin_config_bool_fn,uintptr_t)->uint32_t{std::string name(reinterpret_cast<const char*>(key.data),key.len);
-        if (name=="prepare_1010") return 6;
-        if (name=="jason_hair") return 3;
-        if (name=="lucia_hair") return 4;
-        if (name=="lucia_makeup") return 5;
+        if (name=="enabled") active=defaultValue;
+        if (name=="prepare_1010") { prepare=defaultValue; return 6; }
+        if (name=="jason_hair") { styles[0]=defaultValue; return 3; }
+        if (name=="lucia_hair") { styles[1]=defaultValue; return 4; }
+        if (name=="lucia_makeup") { styles[2]=defaultValue; return 5; }
         return name=="enabled"?1:2;};
     h.config.get_bool=[](uintptr_t,uint32_t id){return id==6 ? prepare : id>=3 ? styles[id-3] : id==1 && active;};
     h.config.register_button=[](uintptr_t,pengvin_utf8_t,pengvin_utf8_t,pengvin_utf8_t,
@@ -135,7 +136,17 @@ int main() {
     h.natives.on_script_thread=[](){return true;};
     assert(!entry(&h,&cb));
     h.title_timestamp=1794606036;
+    static_assert(PENGVIN_MOD_ABI_MINOR==10);
+    static_assert(sizeof(pengvin_host_api_t)==1768);
+    h.size=offsetof(pengvin_host_api_t,line);
+    assert(h.size==1752);
+    assert(!entry(&h,&cb) && buttons.empty());
+    h.size=sizeof(h)-1;
+    assert(!entry(&h,&cb) && buttons.empty());
+    h.size=sizeof(h);
     assert(entry(&h,&cb) && buttons.size()==6);
+    puts("PASS: 1752-byte ABI 1.9 and truncated 1.10 tables rejected, full 1768-byte ABI 1.10 accepted");
+
     auto press=[](unsigned i){buttons.at(i).press(buttons.at(i).id,i+3);};
     auto run=[&](unsigned frames=150){
         for(unsigned i=0;i<frames;++i) {
@@ -144,7 +155,15 @@ int main() {
             assert(writes-before<=1);
         }
     };
-    run();
+    assert(active && !prepare && !styles[0] && !styles[1] && !styles[2]);
+    for(unsigned i=0;i<2;i++) {
+        watcher.on_read(0,PENGVIN_UTF8_LIT("SARC0014"),nullptr);
+        uint64_t args[]={collab::ids[0],0};
+        postRead(0,0,args,2,nullptr);
+        run(4000);
+        assert(!writes && !postWrites && !attached && scans.empty());
+    }
+    puts("PASS: two simulated Chapter 3 loads with default settings and zero gameplay changes");
     objectives[4]={collab::artwork,40,collab::finished};
     objectives[108]={collab::vanessa,40,collab::active};
     objectives[109]={collab::laptop,40,collab::finished};
