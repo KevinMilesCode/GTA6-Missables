@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "branch": "main",
+  "mods": [
+    {
+      "id": "missables",
+      "added": "2026-12-29T00:06:51Z",
+      "name": "Missables",
+      "version": "1.0.1",
+      "author": "KevinMilesCode",
+      "updated": "2026-12-29T00:06:51Z",
+      "category": "Gameplay",
+      "summary": "Skip individual photo and poster hunts. Open the garages and claim the cars yourself.",
+      "description": "Open Pause > PengVIn > Mods > Missables in free roam and choose one hunt at a time. Enabling the mod alone changes no story progress. Skip the 1010 mural photos for the Cheetah, AHOL scans for the Blista, No Flusher tags or either set of radio posters. Check Vanessa's keypad after solving her laptop puzzle. Optional magazine hair and makeup switches start off.",
+      "library": "libmissables.so",
+      "requires": [],
+      "hotkeys": "No hotkeys. Use the PengVIn mod menu.",
+      "notes": "Requires title build 1.0.2.1 and PengVIn ABI 1.10. Make a separate manual save first. Scans can persist and AHOL can trigger a $25,000 payment. For an unopened 1010 collab, enable 1010 next load before loading your Chapter 3 save. It marks the announcement as read once. A closed competition stays closed. No Flusher starts the group chat. The HQ invitation remains unconfirmed. Magazine options may overlap with Hair Control, Mirror Styles and Persistent Makeup. Personal use only. Please share the official link. Redistribution requires permission from KevinMilesCode.",
+      "upstream": "https://github.com/KevinMilesCode/GTA6-Missables",
+      "prebuilt": {
+        "repo": "KevinMilesCode/GTA6-Missables",
+        "tag": "v1.0.1",
+        "asset": "missables-1.0.1-linux-x86_64.tar.gz",
+        "sha256": "0c21721d2450306bf5d770c67cacf59c88e5976c76ad202a5b04a6bfd41cf5cb",
+        "size": 40292
+      }
+    }
+  ],
+  "linked": []
+}
