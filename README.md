@@ -1,6 +1,8 @@
 # Missables
 
-Choose which hunts to skip in story mode. Fill in missing mural photos, artwork scans, tags or radio posters. You still follow the messages, open the garages and collect the cars yourself. Missables also checks Vanessa’s keypad and offers three optional magazine style switches.
+Stuck at 111 of 112 AHOL scans? Choose **Finish AHOL scans** to fill in the last one. You’ll still need to follow the message from Diablo Roofing and open the garage yourself.
+
+You can also finish the mural photos, tags or radio posters one set at a time. Vanessa’s keypad check and the three optional magazine styles work separately.
 
 **[Download v1.0.1](https://github.com/KevinMilesCode/GTA6-Missables/releases/tag/v1.0.1)** · [Install](#install) · [Player guide and garage codes](missables/README.md) · [Credits](missables/CREDITS.md)
 
@@ -8,9 +10,9 @@ Build 1.0.2.1 · PengVIn ABI 1.10 · Linux x86-64
 
 ## How it works
 
-**Nothing unlocks automatically.** Enable Missables in the launcher, then open **Pause → PengVIn → Mods → Missables** in free roam. Pick one hunt and resume play. Each button runs once and fills in only the missing items in that set. Open the menu again to choose another.
-
 **Make a separate manual save first.** The game can save completed scans, story progress and payments. Disabling or removing Missables won’t undo them.
+
+Enable Missables in the launcher, then open **Pause → PengVIn → Mods → Missables** in free roam. Pick a hunt and resume play. Each button fills in just the items you’re missing from that set. The other hunts stay as you left them.
 
 ## Choose your shortcuts
 
@@ -30,7 +32,7 @@ Build 1.0.2.1 · PengVIn ABI 1.10 · Linux x86-64
 
 ## Install
 
-**Version 1.0.1 is available on GitHub.** The community catalog request is closed while further playtests are pending. Add the GitHub source in PengVIn or download the archive directly.
+You won’t find Missables in the built-in catalog yet. To install 1.0.1, add this GitHub repo to PengVIn or download the archive below.
 
 ### In PengVIn
 
@@ -49,7 +51,7 @@ Download the [Linux x86-64 package](https://github.com/KevinMilesCode/GTA6-Missa
 
 ## What to expect
 
-The Southside Storage keypad was confirmed in Chapter 3. AHOL reached the **Open** prompt and a pending payment. No Flusher started the group chat. The final Blista pickup, No Flusher HQ invitation and keypad, and magazine styles in shops still need in-game confirmation. Vanessa’s option only checks the garage. The style switches may overlap with Hair Control, Mirror Styles or Persistent Makeup.
+In Chapter 3 testing, the Southside Storage keypad worked. The AHOL test reached the **Open** prompt with the payment still pending, and No Flusher started the group chat. The final Blista pickup, No Flusher HQ invitation and keypad, and magazine styles in shops still need in-game confirmation. Vanessa’s option only checks the garage. The style switches may overlap with Hair Control, Mirror Styles or Persistent Makeup.
 
 ## Update or remove
 
